@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Sejoro | Restaurant & Bar</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="preloader-text">
+            <span>L</span><span>A</span> <span>S</span><span>E</span><span>J</span><span>O</span><span>R</span><span>O</span>
+        </div>
+        <div class="sombrero-icon"><i class="fa-solid fa-hat-cowboy"></i></div>
+        <div class="loading-line"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-brand">
+            <i class="fa-solid fa-hat-cowboy" style="color: var(--brand-orange); margin-right: 10px;"></i>
+            La Sejoro
+        </div>
+        <div class="nav-menu">
+            <a href="#home" class="nav-link" data-i18n="navHome">Startseite</a>
+            <a href="#about" class="nav-link" data-i18n="navAbout">Über Uns</a>
+            <a href="#menu" class="nav-link" data-i18n="navMenu">Frühstück & Tapas</a>
+            <a href="#gallery" class="nav-link" data-i18n="navGallery">Galerie</a>
+            <a href="#reservations" class="nav-link" data-i18n="navRes">Reservierung</a>
+            <button id="langToggle" class="lang-btn">EN</button>
+        </div>
+        <div class="nav-toggle">
+            <div class="line"></div>
+            <div class="line"></div>
+            <div class="line"></div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="home">
+        <!-- Warm, rustic bar background -->
+        <div class="hero-bg" >
+            <img class="ImageHero" src="IMG_3485.jpeg" alt="Hero Background">
+        </div>
+        <div class="hero-content">
+            <p class="hero-subtitle parallax" data-speed="0.2" data-i18n="heroSub">Willkommen bei</p>
+            <h1 class="hero-title parallax" data-speed="0.5">La Sejoro</h1>
+            <p class="hero-desc parallax" data-speed="0.3" data-i18n="heroDesc">Restaurant & Bar in Iserlohn. Genießen Sie unser Frühstück, exzellente Tapas und eine gemütliche Atmosphäre.</p>
+            <a href="#reservations" class="btn btn-primary parallax" data-speed="0.1" data-i18n="heroBtn">Tisch Reservieren</a>
+        </div>
+        <div class="scroll-indicator">
+            <span><i class="fa-solid fa-chevron-down"></i></span>
+            <div class="scroll-line"></div>
+        </div>
+    </header>
+
+    <!-- The About Section -->
+    <section class="about section" id="about">
+        <div class="container">
+            <div class="split-layout">
+                <div class="split-text reveal-left">
+                    <h2 class="section-title" data-i18n="aboutTitle">Unser Ambiente</h2>
+                    <p class="lead" data-i18n="aboutLead">Rustikaler Charme, warmes Licht und echte Gastfreundschaft.</p>
+                    <p data-i18n="aboutP1">Bei La Sejoro erwartet Sie eine einzigartige Kombination aus rustikalem Mauerwerk, gemütlichen Holzmöbeln und liebevollen Details wie Kakteen und Fässern, die Ihnen ein echtes Urlaubsgefühl vermitteln.</p>
+                    <p data-i18n="aboutP2">Ob für ein entspanntes Frühstück von Dienstag bis Samstag oder einen gemütlichen Abend an der Bar – wir freuen uns auf Ihren Besuch in der Von-Scheibler-Straße 7.</p>
+                    
+                    <div class="contact-info-boxes mt-4">
+                        <div class="info-box">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <h4 data-i18n="visitUs">Kommen Sie vorbei</h4>
+                            <p>Von-Scheibler-Straße 7<br>58636 Iserlohn<br>Deutschland</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="split-image reveal-right">
+                    <div class="image-wrapper img-parallax">
+                        <img src="IMG_3485.jpeg" alt="Restaurant Interior">
+                    </div>
+                    <div class="floating-badge">
+                        <i class="fa-solid fa-mug-hot"></i>
+                        <p>La Sejoro</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Menu Section (Interactive) -->
+    <section class="menu-section section" id="menu">
+        <div class="container">
+            <h2 class="section-title text-center reveal-up" data-i18n="menuTitle">Unser Frühstück</h2>
+            <p class="text-center menu-subtitle reveal-up" data-i18n="menuSubtitle">Dienstag bis Samstag 9:00 - 12:00 Uhr</p>
+            
+            <div class="menu-filters reveal-up">
+                <button class="filter-btn active" data-filter="all" data-i18n="filterAll">Alle</button>
+                <button class="filter-btn" data-filter="tapas" data-i18n="filterTapas">Frühstücks-Tapas</button>
+                <button class="filter-btn" data-filter="classic" data-i18n="filterClassic">Klassiker & Brot</button>
+                <button class="filter-btn" data-filter="drinks" data-i18n="filterDrinks">Getränke</button>
+            </div>
+
+            <div class="menu-grid">
+                <!-- Tapas Items -->
+                <div class="menu-item reveal-up" data-category="tapas">
+                    <div class="menu-info">
+                        <h3 data-i18n="tapas1">Rührei oder Spiegelei</h3>
+                        <p data-i18n="tapas1d">Frisch zubereitet aus Landeiern.</p>
+                        <span class="price">ab 2,20 €</span>
+                    </div>
+                </div>
+                <div class="menu-item reveal-up" data-category="tapas">
+                    <div class="menu-info">
+                        <h3 data-i18n="tapas2">Tomate mit Burrata</h3>
+                        <p data-i18n="tapas2d">Frische Tomaten, cremiger Burrata, Olivenöl.</p>
+                        <span class="price">5,50 €</span>
+                    </div>
+                </div>
+                <div class="menu-item reveal-up" data-category="tapas">
+                    <div class="menu-info">
+                        <h3 data-i18n="tapas3">Serrano Schinken</h3>
+                        <p data-i18n="tapas3d">Feinster luftgetrockneter spanischer Schinken.</p>
+                        <span class="price">5,00 €</span>
+                    </div>
+                </div>
+                <div class="menu-item reveal-up" data-category="tapas">
+                    <div class="menu-info">
+                        <h3 data-i18n="tapas4">Avocado & Lachs</h3>
+                        <p data-i18n="tapas4d">Frische Avocado (3,20 €) und feiner Lachs (6,50 €).</p>
+                        <span class="price">ab 3,20 €</span>
+                    </div>
+                </div>
+
+                <!-- Classic & Bread -->
+                <div class="menu-item reveal-up" data-category="classic">
+                    <div class="menu-info">
+                        <h3 data-i18n="classic1">Großes Frühstück</h3>
+                        <p data-i18n="classic1d">Normale Brötchen, Körnerbrötchen, Serrano-Schinken, gekochter Schinken, Salami, Putenbrust, Gouda, Manchego, Pistacchio-Käse, Gurke, Tomate, Marmeladen, Butter, Ei, Kaffee/Tee.</p>
+                        <span class="price">14,20 €</span>
+                    </div>
+                </div>
+                <div class="menu-item reveal-up" data-category="classic">
+                    <div class="menu-info">
+                        <h3 data-i18n="classic2">Brötchen & Croissant</h3>
+                        <p data-i18n="classic2d">Normales Brötchen (1,00 €), Körnerbrötchen (2,00 €), Croissant (2,80 €).</p>
+                        <span class="price">ab 1,00 €</span>
+                    </div>
+                </div>
+                <div class="menu-item reveal-up" data-category="classic">
+                    <div class="menu-info">
+                        <h3 data-i18n="classic3">Käse Variation</h3>
+                        <p data-i18n="classic3d">Manchego Käse oder Pistacchio Käse.</p>
+                        <span class="price">5,00 €</span>
+                    </div>
+                </div>
+                <div class="menu-item reveal-up" data-category="classic">
+                    <div class="menu-info">
+                        <h3 data-i18n="classic4">Süßes & Gesundes</h3>
+                        <p data-i18n="classic4d">Müsli Bowl (4,90 €), Obstsalat (4,90 €), Dreierlei Marmelade (2,90 €).</p>
+                        <span class="price">ab 2,90 €</span>
+                    </div>
+                </div>
+
+                <!-- Drinks -->
+                <div class="menu-item reveal-up" data-category="drinks">
+                    <div class="menu-info">
+                        <h3 data-i18n="drink1">Orangensaft</h3>
+                        <p data-i18n="drink1d">Frisch gepresst, 0,2l.</p>
+                        <span class="price">3,50 €</span>
+                    </div>
+                </div>
+                <div class="menu-item reveal-up" data-category="drinks">
+                    <div class="menu-info">
+                        <h3 data-i18n="drink2">Prosecco</h3>
+                        <p data-i18n="drink2d">Ein Glas zum Anstoßen, 0,1l.</p>
+                        <span class="price">5,00 €</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Info Section (Hours & Payment) -->
+    <section class="info-section section" id="info">
+        <div class="container">
+            <div class="info-grid">
+                <!-- Hours -->
+                <div class="hours-box reveal-up">
+                    <h2 class="info-title text-center"><span data-i18n="openTitle">Unsere</span><br><span class="fancy-title" data-i18n="openSubtitle">Öffnungszeiten</span></h2>
+                    <div class="separator-center"></div>
+                    <ul class="hours-list">
+                        <li><strong data-i18n="mon">Montag</strong><span class="closed" data-i18n="monTime">Geschlossen</span></li>
+                        <li><strong data-i18n="tue">Dienstag</strong><span>09:00 - 23:00</span></li>
+                        <li><strong data-i18n="wed">Mittwoch</strong><span>09:00 - 23:00</span></li>
+                        <li><strong data-i18n="thu">Donnerstag</strong><span>09:00 - 23:00</span></li>
+                        <li><strong data-i18n="fri">Freitag</strong><span>09:00 - 00:00</span></li>
+                        <li><strong data-i18n="sat">Samstag</strong><span>09:00 - 00:00</span></li>
+                        <li><strong data-i18n="sun">Sonntag</strong><span class="closed" data-i18n="sunTime">Geschlossen</span></li>
+                    </ul>
+                </div>
+                
+                <!-- Payment -->
+                <div class="payment-box reveal-up" style="transition-delay: 0.2s;">
+                    <h2 class="info-title text-center"><span data-i18n="payTitle">Verfügbare</span><br><span class="fancy-title" data-i18n="paySubtitle">Zahlungsmöglichkeiten</span></h2>
+                    <div class="separator-center"></div>
+                    <div class="payment-icons">
+                        <div class="pay-item">
+                            <i class="fa-solid fa-money-bill-wave"></i>
+                            <span data-i18n="payCash">Cash</span>
+                        </div>
+                        <div class="pay-item">
+                            <i class="fa-solid fa-wifi" style="transform: rotate(90deg);"></i>
+                            <span data-i18n="payContact">Contactless payment</span>
+                        </div>
+                        <div class="pay-item">
+                            <i class="fa-brands fa-cc-mastercard"></i>
+                            <span>Mastercard</span>
+                        </div>
+                        <div class="pay-item">
+                            <i class="fa-brands fa-cc-visa"></i>
+                            <span>VISA</span>
+                        </div>
+                        <div class="pay-item">
+                            <div class="icon-text">Maestro</div>
+                            <span>Maestro</span>
+                        </div>
+                        <div class="pay-item">
+                            <div class="icon-text">EC</div>
+                            <span>EC Card</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location & Map -->
+    <section class="location-section section" id="location">
+        <div class="container">
+            <h2 class="section-title text-center reveal-up" data-i18n="locTitle">Standort</h2>
+            <div class="map-container reveal-up">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2503.266292398579!2d7.697410015752063!3d51.38048297961298!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47b95cc4b490d18d%3A0xc3c5770c0c169d2d!2sVon-Scheibler-Stra%C3%9Fe%207%2C%2058636%20Iserlohn%2C%20Germany!5e0!3m2!1sen!2sus!4v1689000000000!5m2!1sen!2sus" width="100%" height="450" style="border:0; border-radius: 10px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Gallery (Horizontal Scroll Illusion) -->
+    <section class="gallery-section section" id="gallery">
+        <h2 class="section-title text-center reveal-up" data-i18n="galleryTitle">Impressionen</h2>
+        <div class="gallery-marquee">
+            <div class="marquee-track">
+                <!-- Using Unsplash placeholders with rustic/bar vibe -->
+                <img src="https://waldstadtpanorama-iserlohn.de/site/assets/files/2166/la_sejoro.522x420.jpg" alt="Bar Interior">
+                <img src="https://cdn.website.dish.co/media/38/d4/9648216/La-Sejoro-029127c1-1494-45c1-9ccc-73ab505ee0da-jpeg.jpg" alt="Dining Tables">
+                <img src="https://img.restaurantguru.com/c9f3-Restaurant-La-Sejoro-food.jpg" alt="Cactus Detail">
+                <img src="https://cdn.website.dish.co/media/4c/da/4493703/La-Sejoro-WhatsApp-Image-2022-03-09-at-18-50-04-4-jpeg.jpg" alt="Drinks">
+                <!-- Duplicated for infinite scroll -->
+                <img src="https://menu.restaurantguru.com/m5/La-Sejoro-menu.jpg" alt="Bar Interior">
+                <img src="hhttps://img.restaurantguru.com/w550/h367/r690-La-Sejoro-picture.jpg" alt="Dining Tables">
+                <img src="https://img.restaurantguru.com/ccd2-Restaurant-La-Sejoro-drink.jpg" alt="Cactus Detail">
+                <img src="https://cdn.website.dish.co/media/1a/87/4493693/La-Sejoro-WhatsApp-Image-2022-03-09-at-18-50-04-2-jpeg.jpg" alt="Drinks">
+            </div>
+        </div>
+    </section>
+
+    <!-- The Grand Reservation -->
+    <section class="reservations-grand section" id="reservations">
+        <div class="container">
+            <div class="res-container reveal-up">
+                <div class="res-left">
+                    <h2 data-i18n="resTitle">Tisch<br>Reservieren</h2>
+                    <p data-i18n="resDesc">Buchen Sie Ihren Tisch bei La Sejoro. Ihre Reservierungsanfrage wird direkt per E-Mail an uns gesendet.</p>
+                    <div class="contact-lux">
+                        <p><i class="fa-solid fa-phone" style="color: var(--brand-orange);"></i> <strong data-i18n="callUs">Rufen Sie an:</strong> +49 2371 7789200</p>
+                        <p><i class="fa-solid fa-envelope" style="color: var(--brand-orange);"></i> <strong data-i18n="emailUs">Schreiben Sie uns:</strong> la.sejoro@gmail.com</p>
+                    </div>
+                </div>
+                <div class="res-right">
+                    <!-- Standard POST for FormSubmit to ensure functionality and activation works properly -->
+                    <form action="https://formsubmit.co/la.sejoro@gmail.com" method="POST" id="grandResForm" class="lux-form">
+                        <!-- Redirect to website after submission -->
+                        <input type="hidden" name="_next" value="#">
+                        <input type="hidden" name="_subject" value="Neue La Sejoro Reservierung!">
+                        
+                        <div class="input-group">
+                            <input type="text" id="guestName" name="Name" required>
+                            <label data-i18n="formName">Ihr Name</label>
+                            <div class="line-effect"></div>
+                        </div>
+                        <div class="input-group">
+                            <input type="email" id="guestEmail" name="Email" required>
+                            <label data-i18n="formEmail">E-Mail Adresse</label>
+                            <div class="line-effect"></div>
+                        </div>
+                        <div class="input-group">
+                            <input type="tel" id="guestPhone" name="Telefon" required>
+                            <label data-i18n="formPhone">Telefonnummer</label>
+                            <div class="line-effect"></div>
+                        </div>
+                        <div class="row">
+                            <div class="input-group">
+                                <input type="date" id="resDate" name="Datum" required>
+                                <div class="line-effect"></div>
+                            </div>
+                            <div class="input-group">
+                                <select id="resTime" name="Uhrzeit" required>
+                                    <option value="" disabled selected data-i18n="formTime">Uhrzeit</option>
+                                    <option value="09:00" data-i18n="optBreak1">09:00 (Frühstück)</option>
+                                    <option value="10:00" data-i18n="optBreak2">10:00 (Frühstück)</option>
+                                    <option value="11:00" data-i18n="optBreak3">11:00 (Frühstück)</option>
+                                    <option value="18:00">18:00</option>
+                                    <option value="19:00">19:00</option>
+                                    <option value="20:00">20:00</option>
+                                </select>
+                                <div class="line-effect"></div>
+                            </div>
+                        </div>
+                        <div class="input-group">
+                            <select id="partySize" name="Personen" required>
+                                <option value="" disabled selected data-i18n="optPersons">Anzahl Personen</option>
+                                <option value="1 Person" data-i18n="opt1">1 Person</option>
+                                <option value="2 Personen" data-i18n="opt2">2 Personen</option>
+                                <option value="3 Personen" data-i18n="opt3">3 Personen</option>
+                                <option value="4 Personen" data-i18n="opt4">4 Personen</option>
+                                <option value="5 Personen" data-i18n="opt5">5 Personen</option>
+                                <option value="6+ Personen" data-i18n="opt6">6+ Personen (Bitte anrufen)</option>
+                            </select>
+                            <div class="line-effect"></div>
+                        </div>
+                        <button type="submit" class="btn btn-submit" id="submitBtn">
+                            <span class="btn-text" data-i18n="btnSubmit">Reservierung anfragen</span>
+                            <span class="btn-hover-layer"></span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="grand-footer">
+        <div class="footer-bg"></div>
+        <div class="container footer-content">
+            <h1 class="footer-brand"><i class="fa-solid fa-hat-cowboy" style="color: var(--brand-orange);"></i> La Sejoro</h1>
+            <div class="footer-links">
+                <a href="#home" data-i18n="navHome">Startseite</a>
+                <a href="#menu" data-i18n="navMenu">Frühstück & Tapas</a>
+                <a href="#reservations" data-i18n="navRes">Reservierung</a>
+            </div>
+            <div class="contact-lux" style="margin-bottom: 2rem; display: flex; justify-content: center; gap: 2rem; flex-wrap: wrap;">
+                <p><i class="fa-solid fa-location-dot" style="color: var(--brand-orange);"></i> Von-Scheibler-Straße 7, 58636 Iserlohn</p>
+                <p><i class="fa-solid fa-envelope" style="color: var(--brand-orange);"></i> la.sejoro@gmail.com</p>
+                <p><i class="fa-solid fa-phone" style="color: var(--brand-orange);"></i> +49 2371 7789200</p>
+            </div>
+            <p class="copyright">&copy; 2026 La Sejoro Restaurant & Bar. Alle Rechte vorbehalten.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
